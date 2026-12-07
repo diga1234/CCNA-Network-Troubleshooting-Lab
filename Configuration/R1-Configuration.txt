@@ -1,0 +1,32 @@
+R1 ROUTER CONFIGURATION
+
+enable
+configure terminal
+hostname R1
+interface fastEthernet 0/0
+ip address 192.168.0.1 255.255.255.0
+no shutdown
+exit
+interface fastEthernet 0/1
+ip address 10.0.0.1 255.255.255.252
+no shutdown
+exit
+ip dhcp pool LAN1
+network 192.168.0.0 255.255.255.0
+default-router 192.168.0.1
+dns-server 8.8.8.8
+exit
+router eigrp 100
+network 192.168.0.0 0.0.0.255
+network 10.0.0.0 0.0.0.3
+exit
+end
+write memory
+
+VERIFICATION COMMANDS
+
+show ip interface brief
+show ip route
+show ip protocols
+show ip eigrp neighbors
+show ip dhcp binding
