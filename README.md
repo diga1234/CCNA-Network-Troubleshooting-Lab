@@ -19,7 +19,7 @@ This project demonstrates practical networking skills using Cisco Packet Tracer.
 
 - 2 Cisco 2811 Routers
 - 2 Cisco 2960 Switches
-- 4 End Devices
+- 6 End Devices
 - 2 LAN Networks
 - 1 Inter-Router Connection
 
