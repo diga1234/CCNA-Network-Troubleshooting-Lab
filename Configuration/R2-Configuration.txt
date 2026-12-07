@@ -8,7 +8,7 @@ ip address 192.168.1.1 255.255.255.0
 no shutdown
 exit
 interface fastEthernet 0/1
-ip address 10.0.0.2 255.255.255.252
+ip address 10.0.0.2 255.255.255.0
 no shutdown
 exit
 ip dhcp pool LAN2
@@ -18,7 +18,7 @@ dns-server 8.8.8.8
 exit
 router eigrp 100
 network 192.168.1.0 0.0.0.255
-network 10.0.0.0 0.0.0.3
+network 10.0.0.0 0.0.0.255
 exit
 end
 write memory
